@@ -1,8 +1,8 @@
 # GENY Energy Meter Test Bench — Comprehensive Repair & Commissioning Guide
 
-> **Language / 语言**：English | [中文版 (README.md)](./README.md)
+> **Language / 语言**：English | [中文版 (README.md)](./README.md) | [← Back to Support Index](../README.md)
 
-> This document consolidates all 21 PDF troubleshooting guides and supporting notes under `support/` in the [`GenyEEM/Doc`](https://github.com/GenyEEM/Doc.git) repository. It covers installation, safety protection, fault diagnosis, board-level testing, component replacement, and parameter calibration for **YC-1893D** and compatible GENY energy meter test benches.
+> This document consolidates all 21 PDF troubleshooting guides and supporting notes under `support/type-d/` in the [`GenyEEM/Doc`](https://github.com/GenyEEM/Doc.git) repository. It covers installation, safety protection, fault diagnosis, board-level testing, component replacement, and parameter calibration for **YC-1893D** and compatible GENY Type-D energy meter test benches.
 
 ---
 
